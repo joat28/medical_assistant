@@ -120,7 +120,7 @@ dev = [
     "typing-extensions==4.16.0",
     "typing-inspection==0.4.4",
     "tzdata==2026.3 ; sys_platform == 'emscripten' or sys_platform == 'win32'",
-    "urllib3==2.7.0",
+    "urllib3==2.8.0",
     "uuid-utils==0.17.0",
     "uvicorn==0.52.4",
     "watchdog==6.0.0 ; sys_platform != 'darwin'",
