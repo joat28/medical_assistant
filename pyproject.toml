@@ -78,7 +78,7 @@ dev = [
     "langchain-text-splitters==1.1.2",
     "langsmith==0.11.2",
     "markupsafe==3.0.3",
-    "multidict==6.7.1",
+    "multidict==6.9.1",
     "my-medical-assistant",
     "narwhals==2.25.0",
     "numpy==2.4.6 ; python_full_version < '3.12'",
